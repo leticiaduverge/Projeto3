@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+
+<html lang="pt">
+<head>
+
+	<meta charset="UTF-8">
+
+	<title>Eu ensino JavaScript</title>
+
+	<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+	<!-- É a partir aqui que escrevemos todo o conteúdo da página web -->
+
+	<link rel="stylesheet" href="style.css">
+	<h1>Manipulação de Texto (Strings)</h1>
+	
+	
+	
+
+<script> 
+	// Função de Manipulação de Texto
+function gerarUsername() {
+    let pNome = prompt("Primeiro nome:");
+    let uNome = prompt("Último nome:");
+
+
+    // Template Literals e Minúsculas
+    let username = `${pNome.toLowerCase()}.${uNome.toLowerCase()}`;
+    let total = `${pNome} ${uNome}`.length;
+
+
+    alert(`Username: ${username} | Total caracteres : ${total}`);
+   
+}
+
+// Função de Inclusão de Texto
+function incluirTexto() {
+	let texto = prompt("Digite um texto:");
+	let inclui = prompt ("Escreve uma palavra e verifica se está na tua frase!");
+
+	if (texto.includes(inclui)) {
+		alert("A palavra está na frase!");
+	} else {
+		alert("A palavra não está na frase.");
+	}
+
+}
+</script>
+	<ol>
+		<h2><li>O que são Strings</li></h2>
+		<p><strong>Strings</strong> são sequências de caracteres que podem ser representadas por letras, números, símbolos e espaços. Em JavaScript, as strings são delimitadas por aspas simples (' ') ou aspas duplas (" ").</p>
+		<h2><li>Como criar Strings</li></h2>
+		<p>Para criar uma <strong>string</strong> em JavaScript, basta atribuir um valor de texto a uma variável utilizando aspas simples ou duplas. Exemplo:</p>
+		<pre><code>let minhaString = "Olá, mundo!";</code></pre>
+		<ul>
+			<li><strong>Concatenação de Strings</strong>: Utiliza o operador <strong>+</strong> para juntar strings.</li>
+		</ul>
+		<p>Podemos criar strings utilizando aspas simples ou duplas, e também é possível concatenar (juntar) strings utilizando o operador <strong>+</strong>. Exemplo:</p>
+		<pre><code>let saudacao = "Olá";
+let nome = "João";
+let mensagem = saudacao + ", " + nome + "!"; // Resultado: "Olá, João!"</code></pre>
+		<ul>
+			<li><strong>Template Literals</strong>: Utiliza crases (` `) e permite interpolação de variáveis com ${variavel}.</li>	
+		</ul>	
+		<p>Outra forma de criar strings é utilizando <strong>Template Literals</strong>, que permitem a interpolação de variáveis dentro da string utilizando a sintaxe <strong>${variavel}</strong>. Exemplo:</p>
+		<pre><code>let nome = "Letícia";
+let mensagem = `Olá, ${nome}!`; // Resultado: "Olá, Letícia!"</code></pre>
+		<h2><li>Como manipular Strings</li></h2>
+		<p><strong>Manipulação de strings</strong> em JavaScript envolve criar, formatar, pesquisar e transformar cadeias de texto utilizando delimitadores, propriedades e métodos nativos da linguagem.</p>
+		<ul>
+		<h2><li>Propriedades e métodos</li></h2>
+		</ul>
+		<p>JavaScript oferece diversas propriedades e métodos para manipulação de strings, como <strong>.length</strong>, <strong>.toUpperCase()</strong>, <strong>.toLowerCase()</strong>, <strong>.includes()</strong>, entre outros.</p>
+		<ul>
+			<li><strong>Qual a diferença entre Propriedades e Métodos?</strong></li>
+		</ul>
+		<p>Propriedades são características de um objeto, enquanto métodos são funções que podem ser executadas em um objeto. No caso das strings, a propriedade <strong>.length</strong> retorna o tamanho da string, enquanto os métodos <strong>.toUpperCase()</strong> e <strong>.toLowerCase()</strong> transformam a string em letras maiúsculas ou minúsculas, respectivamente.</p>
+		<p>Alguns métodos comuns para manipulação de strings incluem:</p>
+		<ul>
+			<li><strong>.length</strong>: Retorna o tamanho da string.</li>
+			<li><strong>.console.log()</strong>: Exibe a string no console do navegador.</li>
+			<li><strong>.toUpperCase()</strong>: Converte a string para letras maiúsculas.</li>
+			<li><strong>.toLowerCase()</strong>: Converte a string para letras minúsculas.</li>
+			<li><strong>.includes()</strong>: Verifica se a string contém um determinado valor.</li>
+		</ul>
+		<h2><li>Exemplos de manipulação de strings</li></h2>
+		<p>Exemplo de manipulação de strings em JavaScript:</p>
+		<pre><code>// Função de Manipulação de Texto
+function gerarUsername() {
+    let pNome = prompt("Primeiro nome:");
+    let uNome = prompt("Último nome:");
+
+
+    // Template Literals e Minúsculas
+    let username = `${pNome.toLowerCase()}.${uNome.toLowerCase()}`;
+    let total = `${pNome} ${uNome}`.length;
+
+
+    alert(`Username: ${username} | Total caracteres : ${total}`);
+   
+}</code></pre>
+<button onclick="gerarUsername()">Experimenta aqui!</button><br><br>
+<p>Exemplo de Inclusão de Palavras em Strings:</p>
+<pre><code>// Função de Inclusão de Texto
+function incluirTexto() {
+	let texto = prompt("Digite um texto:");
+	let inclui = prompt ("Escreve uma palavra e verifica se está na tua frase!");
+
+	if (texto.includes(inclui)) {
+		alert("A palavra está na frase!");
+	} else {
+		alert("A palavra não está na frase.");
+	}
+
+}</code></pre>
+<button onclick="incluirTexto()">Experimenta aqui!</button>
+
+	</ol>
+</body>

@@ -1,0 +1,39 @@
+/* Fundo e texto principal da página */
+body {
+    background-color: #1b1b2f;     /* Cor de fundo escuro */
+    color: white;                  /* Texto em branco */
+    font-family: Arial, sans-serif;/* Tipo de letra simples */
+    margin: 20px;                  /* Margem nas bordas da página */
+}
+
+/* Título principal */
+h1 {
+    color: #00b4d8;                /* Cor azul para o título */
+    text-align: center;            /* Centrar o título no ecrã */
+}
+
+/* Subtítulos */
+h2 {
+    color: #90e0ef;                /* Azul mais claro para os subtítulos */
+}
+
+/* Parágrafos e listas */
+p, li {
+    font-size: 16px;               /* Tamanho da letra */
+}
+
+/* Caixas onde aparece o código de exemplo */
+pre {
+    background-color: #2b2b40;     /* Fundo cinzento-escuro para o código */
+    color: #a8ee90;                /* Texto do código a verde */
+    padding: 10px;                 /* Espaço interno dentro da caixa */
+}
+
+/* Botões para testar as funções */
+button {
+    background-color: #0077b6;     /* Cor de fundo do botão */
+    color: white;                  /* Cor do texto do botão */
+    padding: 8px 15px;             /* Tamanho do botão (altura e largura) */
+    border: none;                  /* Retira a borda preta padrão */
+    cursor: pointer;               /* Faz aparecer a mãozinha ao passar o rato */
+}
