@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Eu ensino JavaScript - Manipulação de Texto</title>
+	<link rel="stylesheet" href="style.css">
+	<script src="script.js" defer></script>
+</head>
+
+<body>
+
+	<header>
+		<h1>Manipulação de Texto (Strings)</h1>
+	</header>
+
+	<main>
+		<!-- 1. Conceito Base -->
+		<section>
+			<h2>1. O que são Strings</h2>
+			<p><strong>Strings</strong> são sequências de carateres que podem ser representadas por letras, números,
+				símbolos e espaços. Em JavaScript, as strings são delimitadas por aspas simples (<code>' '</code>) ou
+				aspas duplas (<code>" "</code>).</p>
+		</section>
+
+		<!-- 2. Criação e Concatenação -->
+		<section>
+			<h2>2. Como criar e juntar Strings</h2>
+			<p>Para criar uma <strong>string</strong> em JavaScript, basta atribuir um valor de texto a uma variável:
+			</p>
+			<pre><code>let minhaString = "Olá, mundo!";</code></pre>
+
+			<h3>Formas de juntar texto:</h3>
+			<ul>
+				<li>
+					<strong>Concatenação Tradicional (+):</strong> Utiliza o operador <code>+</code> para juntar
+					strings.
+					<pre><code>let saudacao = "Olá";
+let nome = "João";
+let mensagem = saudacao + ", " + nome + "!"; // Resultado: "Olá, João!"</code></pre>
+				</li>
+				<li>
+					<strong>Template Literals:</strong> Utiliza crases (<code>` `</code>) e permite interpolar variáveis
+					diretamente com a sintaxe <code>${variavel}</code>.
+					<pre><code>let nome = "Letícia";
+let mensagem = `Olá, ${nome}!`; // Resultado: "Olá, Letícia!"</code></pre>
+				</li>
+			</ul>
+		</section>
+
+		<!-- 3. Propriedades e Métodos -->
+		<section>
+			<h2>3. Como manipular Strings</h2>
+			<p>A <strong>manipulação de strings</strong> envolve criar, formatar, pesquisar e transformar cadeias de
+				texto utilizando propriedades e métodos nativos da linguagem.</p>
+
+			<p><strong>Diferença entre Propriedades e Métodos:</strong></p>
+			<p>As <em>propriedades</em> são características do objeto (ex.: <code>.length</code> devolve o tamanho),
+				enquanto os <em>métodos</em> são funções executadas sobre o objeto (ex.: <code>.toLowerCase()</code>
+				altera a formatação).</p>
+
+			<h3>Principais métodos e propriedades:</h3>
+			<ul>
+				<li><code>.length</code> – Retorna o número total de carateres da string.</li>
+				<li><code>.toUpperCase()</code> – Converte a string para letras maiúsculas.</li>
+				<li><code>.toLowerCase()</code> – Converte a string para letras minúsculas.</li>
+				<li><code>.includes()</code> – Verifica se a string contém um determinado valor (retorna
+					<code>true</code> ou <code>false</code>).</li>
+			</ul>
+		</section>
+
+		<!-- 4. Exemplos Práticos -->
+		<section>
+			<h2>4. Exemplos Práticos</h2>
+
+			<!-- Exemplo 1: Gerador de Username -->
+			<article>
+				<h3>Exemplo 1: Gerador Automático de Username</h3>
+				<p>Combina <code>.toLowerCase()</code> e a propriedade <code>.length</code>:</p>
+				<pre><code>// Função de Manipulação de Texto
+function gerarUsername() {
+    let pNome = prompt("Primeiro nome:");
+    let uNome = prompt("Último nome:");
+    
+    // Template Literals e Minúsculas
+    let username = `${pNome.toLowerCase()}.${uNome.toLowerCase()}`;
+    let total = `${pNome} ${uNome}`.length;
+    
+    alert(`Username: ${username} | Total caracteres: ${total}`);
+}</code></pre>
+				<button onclick="gerarUsername()">Experimenta aqui!</button>
+			</article>
+
+			<br>
+
+			<!-- Exemplo 2: Pesquisa com .includes() -->
+			<article>
+				<h3>Exemplo 2: Pesquisa de Palavras (.includes)</h3>
+				<p>Verifica se uma palavra existe dentro de uma frase introduzida:</p>
+				<pre><code>// Função de Pesquisa de Texto
+function incluirTexto() {
+    let texto = prompt("Digite uma frase:");
+    let palavra = prompt("Palavra a pesquisar:");
+    
+    // .includes (true ou false)
+    if (texto.includes(palavra)) {
+        alert("A palavra ESTÁ na frase!");
+    } else {
+        alert("A palavra NÃO está na frase.");
+    }
+}</code></pre>
+				<button onclick="incluirTexto()">Experimenta aqui!</button>
+			</article>
+		</section>
+	</main>
+
+</body>
+
+</html>
